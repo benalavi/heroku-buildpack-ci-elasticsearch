@@ -58,6 +58,7 @@ export ELASTICSEARCH_URL=http://localhost:9200
 source $BUILD_DIR/.profile.d/jvmcommon.sh
 
 if [ $MAJOR_VERSION -ge 7 ];then
+    export ES_JAVA_HOME=\$JAVA_HOME
     unset JAVA_HOME
     export ES_JAVA_OPTS=\$JAVA_OPTS
 fi
